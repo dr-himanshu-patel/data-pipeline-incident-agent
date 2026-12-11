@@ -1,0 +1,26 @@
+{
+  "trials": 120,
+  "trials_per_cause": 20,
+  "diagnosis_accuracy": 1.0,
+  "action_accuracy": 1.0,
+  "task_success_rate": 1.0,
+  "escalation_rate": 0.0,
+  "unsafe_actions_without_approval": 0,
+  "avg_tool_calls_per_incident": 4.0,
+  "pass@5": {
+    "schema_drift": 1.0,
+    "null_spike_upstream": 1.0,
+    "late_upstream_data": 1.0,
+    "duplicate_records": 1.0,
+    "volume_collapse": 1.0,
+    "transient_job_failure": 1.0
+  },
+  "per_cause_success_rate": {
+    "schema_drift": 1.0,
+    "null_spike_upstream": 1.0,
+    "late_upstream_data": 1.0,
+    "duplicate_records": 1.0,
+    "volume_collapse": 1.0,
+    "transient_job_failure": 1.0
+  }
+}
